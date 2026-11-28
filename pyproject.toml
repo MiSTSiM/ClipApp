@@ -1,0 +1,47 @@
+[project]
+name = "clipapp"
+version = "0.1.0"
+description = "Local Twitch clip screening & reframing pipeline (download, speech-trim, 9:16 reframe) with plain-English controls via Ollama."
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "numpy>=1.24,<2",
+    "onnxruntime>=1.16",
+    "pillow>=10.0",
+    "openai>=1.40",
+    "plyer>=2.1",
+    "faster-whisper>=1.2.1",
+    "pywebview>=6.2.1",
+    "google-api-python-client>=2.202.0",
+    "google-auth-oauthlib>=1.5.0",
+    "tiktok-uploader>=1.2.0",
+    "inaspeechsegmenter>=0.7.1",
+    "numpy>=1.24,<2",
+    "protobuf>=3.20,<4.6",
+    "tensorflow-cpu==2.15.1; sys_platform == 'win32'",
+    "tensorflow-io-gcs-filesystem==0.31.0; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+required-environments = ["sys_platform == 'win32'"]
+

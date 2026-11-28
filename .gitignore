@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+# uv lock is committed; local venv is not
+# (uv.lock IS tracked â€” see below)
+
+# App runtime artifacts
+downloads/
+exports/
+models/
+cache/
+settings.json
+*.mp4
+*.wav
+*.onnx
+*.png
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Svelte frontend
+frontend/node_modules/
+frontend/dist/
+config/
+*_diag_log.txt
+*_diag_err.txt
+
+# local chat/session exports — never publish
+exported session/
+*.opencode
